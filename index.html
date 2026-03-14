@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Cosmetics E-commerce</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Cosmetics Store</h1>
+        <div class="shopping-cart">
+            <button id="cart-button">Shopping Cart (<span id="cart-count">0</span>)</button>
+        </div>
+    </header>
+    <main>
+        <section id="product-catalog">
+            <h2>Product Catalog</h2>
+            <div class="product" data-id="1">
+                <h3>Product 1</h3>
+                <p>Description of Product 1</p>
+                <p>Price: $10.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product" data-id="2">
+                <h3>Product 2</h3>
+                <p>Description of Product 2</p>
+                <p>Price: $15.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product" data-id="3">
+                <h3>Product 3</h3>
+                <p>Description of Product 3</p>
+                <p>Price: $20.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- More products can be added here -->
+        </section>
+        <section id="checkout-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <h2>Checkout</h2>
+                <div id="checkout-items"></div>
+                <button id="checkout-button">Proceed to Payment</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Enhanced Cosmetics E-commerce</p>
+    </footer>
+</body>
+</html>
